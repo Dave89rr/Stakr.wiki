@@ -9,3 +9,46 @@ email          | string(100)   | not null, unique
 hashedPassword | string(100)   | not null
 createdAt      | timestamp     | not null
 updatedAt      | timestamp     | not null
+
+## `Comments`
+Column Name    | Data Type     | Details
+-------------  | ------------- | -------------
+id             | integer       | not null, primary key
+userId         | integer       | not null
+cardId         | integer       | not null
+cardId         | Text          | not null
+createdAt      | timestamp     | not null
+updatedAt      | timestamp     | not null
+
+## `Checklists`
+Column Name    | Data Type     | Details
+-------------  | ------------- | -------------
+id             | integer       | not null, primary key
+userId         | integer       | not null
+cardId         | integer       | not null
+name           | string(50)    | not null
+createdAt      | timestamp     | not null
+updatedAt      | timestamp     | not null
+
+## `Board Relationships`
+Column Name    | Data Type     | Details
+-------------  | ------------- | -------------
+id             | integer       | not null, primary key
+userId         | integer       | not null
+cardId         | integer       | not null
+
+## `Workspaces`
+Column Name    | Data Type     | Details
+-------------  | ------------- | -------------
+id             | integer       | not null, primary key
+ownerId        | integer       | not null
+name           | string(50)    | not null
+
+## `Boards`
+Column Name    | Data Type     | Details
+-------------  | ------------- | -------------
+id             | integer       | not null, primary key
+ownerId        | integer       | not null
+workspaceId    | integer       | not null
+name           | string(50)    | not null
+color          | string(100)   |
