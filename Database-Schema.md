@@ -52,3 +52,29 @@ ownerId        | integer       | not null
 workspaceId    | integer       | not null
 name           | string(50)    | not null
 color          | string(100)   |
+
+## `Stacks`
+Column Name    | Data Type     | Details
+-------------  | ------------- | -------------
+id             | integer       | not null, primary key
+userId         | integer       | not null
+boardId        | integer       | not null
+name           | string(50)    | not null
+
+## `Stacks`
+Column Name    | Data Type     | Details
+-------------  | ------------- | -------------
+id             | integer       | not null, primary key
+userId         | integer       | not null
+boardId        | integer       | not null
+name           | string(50)    | not null
+description    | Text          | not null
+color          | string(100)   |
+
+## `Checklist Items`
+Column Name   | Data Type     | Details
+------------- | ------------- | -------------
+id            | integer       | not null, primary key
+checklistId   | integer       | not null
+checked       | Boolean       | not null
+name          | string(50)    | not null
