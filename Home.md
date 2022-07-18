@@ -1,7 +1,7 @@
 # Welcome to the Stakr wiki!
 > _Trello clone_
 
-#### 'Stakr' is a kanban-style, list making application for you and your team to collaborate easily on your ideas. Create workspaces, boards, columns, and cards to organize your plans in one neat environment! _Design inspired by Trello_
+- 'Stakr' is a kanban-style, list making application for you and your team to collaborate easily on your ideas. Create workspaces, boards, columns, and cards to organize your plans in one neat environment! _Design inspired by Trello_
 
 ## [Feature List](https://github.com/Dave89rr/Stakr/wiki/Features)
 - List of features needed for Stakr's minimum viable product, MVP
