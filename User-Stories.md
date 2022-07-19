@@ -139,7 +139,7 @@
 
 ## Edit Cards
 
-* When I'm on `/c/:cardId/:cardname/` or `/b/:cardId/
+* When I'm on `/c/:cardId/:cardname/` or `/b/:cardId/`
     * Edit a card's name or description
       * So I can keep the card's information up-to-date
 * When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
