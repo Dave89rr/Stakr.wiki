@@ -1,5 +1,7 @@
 ![image](https://user-images.githubusercontent.com/99220434/179657666-b4e1fa0c-9ab0-402e-9ec5-f99a2d0c8450.png)
 
+# Four main criteria and Users
+
 ## `Users`
 Column Name    | Data Type     | Details
 -------------  | ------------- | -------------
@@ -10,71 +12,75 @@ hashedPassword | string(100)   | not null
 createdAt      | timestamp     | not null
 updatedAt      | timestamp     | not null
 
-## `Comments`
+## `Board Relationships`  _Join table for Workspaces and Users_
 Column Name    | Data Type     | Details
 -------------  | ------------- | -------------
 id             | integer       | not null, primary key
-userId         | integer       | not null
-cardId         | integer       | not null
-cardId         | Text          | not null
-createdAt      | timestamp     | not null
-updatedAt      | timestamp     | not null
-
-## `Checklists`
-Column Name    | Data Type     | Details
--------------  | ------------- | -------------
-id             | integer       | not null, primary key
-userId         | integer       | not null
-cardId         | integer       | not null
-name           | string(50)    | not null
-createdAt      | timestamp     | not null
-updatedAt      | timestamp     | not null
-
-## `Board Relationships`
-Column Name    | Data Type     | Details
--------------  | ------------- | -------------
-id             | integer       | not null, primary key
-userId         | integer       | not null
-cardId         | integer       | not null
+userId         | integer       | not null, FK Users
+cardId         | integer       | not null, FK Cards
 
 ## `Workspaces`
 Column Name    | Data Type     | Details
 -------------  | ------------- | -------------
 id             | integer       | not null, primary key
-ownerId        | integer       | not null
+userId         | integer       | not null, FK Users
 name           | string(50)    | not null
+
+## `Stacks`
+Column Name    | Data Type     | Details
+-------------  | ------------- | -------------
+id             | integer       | not null, primary key
+userId         | integer       | not null, FK Users
+boardId        | integer       | not null, FK Boards
+name           | string(50)    | not null
+position       | integer       | not null, default 1
 
 ## `Boards`
 Column Name    | Data Type     | Details
 -------------  | ------------- | -------------
 id             | integer       | not null, primary key
-ownerId        | integer       | not null
-workspaceId    | integer       | not null
+userId         | integer       | not null, FK Users
+workspaceId    | integer       | not null, FK Workspaces
 name           | string(50)    | not null
 color          | string(100)   |
 
-## `Stacks`
+## `Cards`
 Column Name    | Data Type     | Details
 -------------  | ------------- | -------------
 id             | integer       | not null, primary key
-userId         | integer       | not null
-boardId        | integer       | not null
-name           | string(50)    | not null
-
-## `Stacks`
-Column Name    | Data Type     | Details
--------------  | ------------- | -------------
-id             | integer       | not null, primary key
-userId         | integer       | not null
-boardId        | integer       | not null
+userId         | integer       | not null, FK Users
+boardId        | integer       | not null, FK Boards
 name           | string(50)    | not null
 description    | Text          | not null
 color          | string(100)   |
+position       | integer       | not null, default 1
 
-## `Checklist Items`
+
+## `Comments` _Bonus #1_
+Column Name    | Data Type     | Details
+-------------  | ------------- | -------------
+id             | integer       | not null, primary key
+userId         | integer       | not null, FK Users
+cardId         | integer       | not null, FK Cards
+comment        | Text          | not null
+createdAt      | timestamp     | not null
+updatedAt      | timestamp     | not null
+
+## `Checklists` _Bonus #2_
+Column Name    | Data Type     | Details
+-------------  | ------------- | -------------
+id             | integer       | not null, primary key
+userId         | integer       | not null, FK Users
+cardId         | integer       | not null, FK Cards
+name           | string(50)    | not null
+createdAt      | timestamp     | not null
+updatedAt      | timestamp     | not null
+
+## `Checklist Items` _Bonus #2_
 Column Name   | Data Type     | Details
 ------------- | ------------- | -------------
 id            | integer       | not null, primary key
-checklistId   | integer       | not null
-checked       | Boolean       | not null
+checklistId   | integer       | not null, FK Checklists
+checked       | Boolean       | not null, default False
 name          | string(50)    | not null
+
