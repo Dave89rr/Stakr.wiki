@@ -59,3 +59,13 @@
     * View my own workspaces
   * When I'm on `/:workspace/home`
     * View a specific workspace
+
+* When I'm on `/b/:boardId`
+    * View a specific board
+      * So I can see information about a specific board and its lists
+      
+* As a logged out user, I want to be able to:
+  * When I'm on `/`
+    * View the home page so that I have an idea what the website is about
+      * So that I can make a decision if I want to sign up for an account
+
