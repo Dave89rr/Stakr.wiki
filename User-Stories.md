@@ -56,14 +56,14 @@
 
 ## Updating Workspaces
 
-* As a logged in user, I want to be able to:
+* As a logged in user and owner of a workspace, I want to be able to:
   * When I'm on `/:workspace/home`
     * I can edit my workspace's name or members
       * So I can keep my workspace team up-to-date
 
 ## Deleting Workspaces
 
-* As a logged in user, I want to be able to:
+* As a logged in user and owner of a workspace, I want to be able to:
   * When I'm on `/:workspace/home`
     * Delete my workspaces
       * So I can remove workspaces that are no longer needed
@@ -72,89 +72,100 @@
 
 ## Create Boards
 
-* When I'm on `/workspace/home` or `/:username/boards`
-    * Add a board to a workspace
-      * So that I can start a theme or topic to work on in the newly created board
+* As a logged in user and member of a workspace, I want to be able to:
+  * When I'm on `/workspace/home` or `/:username/boards`
+      * Add a board to a workspace
+        * So that I can start a theme or topic to work on in the newly created board
 
 ## View Boards
 
-* When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
-    * View a specific board
-      * So I can see information about a specific board and its stacks
+* As a logged in user and member of a workspace, I want to be able to:
+  * When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
+      * View a specific board
+        * So I can see information about a specific board and its stacks
 
 ## Edit Boards
 
-* When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
-    * Edit a specific board's name
-      * So I can keep the board's name up-to-date with its theme
+* As a logged in user and member of a workspace, I want to be able to:
+  * When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
+      * Edit a specific board's name
+        * So I can keep the board's name up-to-date with its theme
 
 ## Deleting Boards
 
-* When I'm on `/workspace/home` or `/:username/boards`
-    * Delete a board 
-      * So I can clean up my workspace
+* As a logged in user and member of a workspace, I want to be able to:
+  * When I'm on `/workspace/home` or `/:username/boards`
+      * Delete a board 
+        * So I can clean up my workspace
 
 
 # Stacks
 
 ## Create Stacks
 
-* When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
-    * Add a stack to a board
-      * So that I can organize steps or topics in the board
+* As a logged in user and member of a workspace, I want to be able to:
+  * When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
+      * Add a stack to a board
+        * So that I can organize steps or topics in the board
 
 ## View Stacks
 
-* When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
-    * View all stacks that belong to a specific board
-      * So that at a glance I can see where cards are for each stack
+* As a logged in user and member of a workspace, I want to be able to:
+  * When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
+      * View all stacks that belong to a specific board
+        * So that at a glance I can see where cards are for each stack
 
 ## Edit stacks
 
-* When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
-    * Edit a specific stack's name
-      * So I can make sure the stack's name matches the step or topic it represents currently
-    * Edit the stack order
-      * So I can make sure the stacks are in an order that makes sense to the theme or steps for the project
+* As a logged in user and member of a workspace, I want to be able to:
+  * When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
+      * Edit a specific stack's name
+        * So I can make sure the stack's name matches the step or topic it represents currently
+      * Edit the stack order
+        * So I can make sure the stacks are in an order that makes sense to the theme or steps for the project
 
 ## Deleting Stacks
 
-* When I'm on `/workspace/home` or `/:username/boards`
-    * Delete a stack
-      * So I can clean up my workspace or remove stacks created by accident
+* As a logged in user and member of a workspace, I want to be able to:
+  * When I'm on `/workspace/home` or `/:username/boards`
+      * Delete a stack
+        * So I can clean up my workspace or remove stacks created by accident
 
 # Cards
 
 ## Create Cards
-
-* When I'm on `/workspace/home` or `/:username/boards`
-    * Add a card to a stack
-      * So that I can denote a sub-step for the stack's step or theme
+* As a logged in user and member of a workspace, I want to be able to:
+  * When I'm on `/workspace/home` or `/:username/boards`
+      * Add a card to a stack
+        * So that I can denote a sub-step for the stack's step or theme
 
 ## View Cards
 
-* When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
-    * View all cards for all stacks
-      * So that at a glance I can see where cards are for each stack
+* As a logged in user and member of a workspace, I want to be able to:
+  * When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
+      * View all cards for all stacks
+        * So that at a glance I can see where cards are for each stack
 
 ## Edit Cards
 
-* When I'm on `/c/:cardId/:cardname/` or `/b/:cardId/`
-    * Edit a card's name or description
-      * So I can keep the card's information up-to-date
-* When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
-    * Quick edit a any card's name
-      * So I can keep the card's name up-to-date without having to open it fully
-    * Edit a card's specific order in the stack
-      * So I can make sure the cards are in the correct order according to sub-step
-    * Edit a card's stack (move between stacks)
-      * So I can make sure the cards are in the correct stack to show progress in the steps
+* As a logged in user and member of a workspace, I want to be able to:
+  * When I'm on `/c/:cardId/:cardname/` or `/b/:cardId/`
+      * Edit a card's name or description
+        * So I can keep the card's information up-to-date
+  * When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
+      * Quick edit a any card's name
+        * So I can keep the card's name up-to-date without having to open it fully
+      * Edit a card's specific order in the stack
+        * So I can make sure the cards are in the correct order according to sub-step
+      * Edit a card's stack (move between stacks)
+        * So I can make sure the cards are in the correct stack to show progress in the steps
 
 ## Deleting Cards
 
-* When I'm on `/c/:cardId/:cardname/` or `/b/:cardId/`
-    * Delete a card
-      * So I can clean up my stacks of cards that are no longer relevant or needed
-* When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
-    * Access a quick delete a card menu
-      * So I can clean up my stacks of cards that are no longer relevant or needed
+* As a logged in user and member of a workspace, I want to be able to:
+  * When I'm on `/c/:cardId/:cardname/` or `/b/:cardId/`
+      * Delete a card
+        * So I can clean up my stacks of cards that are no longer relevant or needed
+  * When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
+      * Access a quick delete a card menu
+        * So I can clean up my stacks of cards that are no longer relevant or needed
