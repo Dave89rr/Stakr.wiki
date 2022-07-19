@@ -1,5 +1,4 @@
-
-![image](https://user-images.githubusercontent.com/99220434/179659918-f0c0a45c-4701-42c0-832e-f95bdb332a51.png)
+![image](https://user-images.githubusercontent.com/99220434/179802088-b552435d-b62c-4cd3-b395-e3d3a154416e.png)
 
 
 # Four main criteria and Users
@@ -8,7 +7,7 @@
 Column Name    | Data Type     | Details
 -------------  | ------------- | -------------
 id             | integer       | not null, primary key
-userName       | string(20)    | not null, unique
+username       | string(20)    | not null, unique
 email          | string(100)   | not null, unique
 hashedPassword | string(100)   | not null
 createdAt      | timestamp     | not null
@@ -32,8 +31,8 @@ name           | string(50)    | not null
 Column Name    | Data Type     | Details
 -------------  | ------------- | -------------
 id             | integer       | not null, primary key
-userId         | integer       | not null, FK Users
 boardId        | integer       | not null, FK Boards
+username       | string(20)    | not null
 name           | string(50)    | not null
 position       | integer       | not null, default 1
 
@@ -41,8 +40,8 @@ position       | integer       | not null, default 1
 Column Name    | Data Type     | Details
 -------------  | ------------- | -------------
 id             | integer       | not null, primary key
-userId         | integer       | not null, FK Users
 workspaceId    | integer       | not null, FK Workspaces
+username       | string(20)    | not null
 name           | string(50)    | not null
 color          | string(100)   |
 
@@ -50,14 +49,15 @@ color          | string(100)   |
 Column Name    | Data Type     | Details
 -------------  | ------------- | -------------
 id             | integer       | not null, primary key
-userId         | integer       | not null, FK Users
 boardId        | integer       | not null, FK Boards
+username       | string(20)    | not null
 name           | string(50)    | not null
 description    | Text          | not null
 color          | string(100)   |
 position       | integer       | not null, default 1
+## `Bonus Features`
 
-![image](https://user-images.githubusercontent.com/99220434/179657666-b4e1fa0c-9ab0-402e-9ec5-f99a2d0c8450.png)
+![image](https://user-images.githubusercontent.com/99220434/179803946-eca8416c-106a-4596-8fd7-955d57adb318.png)
 
 ## `Comments` _Bonus #1_
 Column Name    | Data Type     | Details
@@ -90,14 +90,15 @@ name          | string(50)    | not null
 
 ## `Relationships Table`
 
-| Model              | Has Many                                                                    | Belongs to Many   | Belongs to One    |
-| ------------------ | --------------------------------------------------------------------------- | ----------------- | ----------------- |
-| Users              | BoardRelationships, Workspaces, Comments, Boards, Stacks, Cards, Checklists | N/A               | N/A               |
-| BoardRelationships | N/A                                                                         | Users, Workspaces | N/A               |
-| Workspaces         | BoardRelationships, Boards                                                  | N/A               | Users             |
-| Boards             | Stacks                                                                      | N/A               | Workspaces, Users |
-| Stacks             | Cards                                                                       | N/A               | Boards, Users     |
-| Cards              | Comments, Checklists                                                        | N/A               | Users, Stacks     |
-| Comments           | N/A                                                                         | N/A               | Cards, Users      |
-| Checklists         | ChecklistItems                                                              | N/A               | Cards, Users      |
-| ChecklistItems     | N/A                                                                         | N/A               | Checklists        |
+| Model              | Has Many                                                                    | Belongs to Many   | Belongs to One |
+| ------------------ | --------------------------------------------------------------------------- | ----------------- | -------------- |
+| Users              | BoardRelationships, Workspaces, Comments, Boards, Stacks, Cards, Checklists | N/A               | N/A            |
+| BoardRelationships | N/A                                                                         | Users, Workspaces | N/A            |
+| Workspaces         | BoardRelationships, Boards                                                  | N/A               | Users          |
+| Boards             | Stacks                                                                      | N/A               | Workspaces     |
+| Stacks             | Cards                                                                       | N/A               | Boards         |
+| Cards              | Comments, Checklists                                                        | N/A               | Stacks         |
+| Comments           | N/A                                                                         | N/A               | Cards, Users   |
+| Checklists         | ChecklistItems                                                              | N/A               | Cards, Users   |
+| ChecklistItems     | N/A                                                                         | N/A               | Checklists     |
+
