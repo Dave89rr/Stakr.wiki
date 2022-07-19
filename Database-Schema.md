@@ -88,7 +88,7 @@ checked       | Boolean       | not null, default False
 name          | string(50)    | not null
 
 
-## `Relationships`
+## `Relationships Table`
 
 | Model              | Has Many                                                                    | Belongs to Many   | Belongs to One    |
 | ------------------ | --------------------------------------------------------------------------- | ----------------- | ----------------- |
