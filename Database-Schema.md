@@ -87,3 +87,17 @@ checklistId   | integer       | not null, FK Checklists
 checked       | Boolean       | not null, default False
 name          | string(50)    | not null
 
+
+## `Relationships`
+
+| Model              | Has Many                                                                    | Belongs to Many   | Belongs to One    |
+| ------------------ | --------------------------------------------------------------------------- | ----------------- | ----------------- |
+| Users              | BoardRelationships, Workspaces, Comments, Boards, Stacks, Cards, Checklists | N/A               | N/A               |
+| BoardRelationships | N/A                                                                         | Users, Workspaces | N/A               |
+| Workspaces         | BoardRelationships, Boards                                                  | N/A               | Users             |
+| Boards             | Stacks                                                                      | N/A               | Workspaces, Users |
+| Stacks             | Cards                                                                       | N/A               | Boards, Users     |
+| Cards              | Comments, Checklists                                                        | N/A               | Users, Stacks     |
+| Comments           | N/A                                                                         | N/A               | Cards, Users      |
+| Checklists         | ChecklistItems                                                              | N/A               | Cards, Users      |
+| ChecklistItems     | N/A                                                                         | N/A               | Checklists        |
