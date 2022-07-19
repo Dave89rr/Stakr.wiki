@@ -152,7 +152,7 @@
 
 ## Deleting Cards
 
-* When I'm on `/c/:cardId/:cardname/` or `/b/:cardId/
+* When I'm on `/c/:cardId/:cardname/` or `/b/:cardId/`
     * Delete a card
       * So I can clean up my stacks of cards that are no longer relevant or needed
 * When I'm on `/b/:boardId/:boardname` or `/b/:boardId`
