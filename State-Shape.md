@@ -1,3 +1,21 @@
+## Workspaces View State Shape (logged in home)
+```
+store = {
+  session: {},
+  workspaces: {
+    workspaceId: {
+      workspaceData,
+      boards: {
+        boardId: {
+          boardData,
+        },
+      },
+    },
+  },
+};
+```
+
+## State Shape Upon first board load
 ```
 store = {
   session: {},
@@ -31,5 +49,5 @@ store = {
       },
     },
   },
-}
+};
 ```
