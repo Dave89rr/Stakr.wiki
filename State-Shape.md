@@ -1,3 +1,4 @@
+```
 store = {
   session: {},
   workspaces: {
@@ -30,4 +31,5 @@ store = {
       },
     },
   },
-};
+}
+```
