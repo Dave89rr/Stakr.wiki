@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/99220434/179802088-b552435d-b62c-4cd3-b395-e3d3a154416e.png)
+![image](https://user-images.githubusercontent.com/100805072/179890604-3ff09515-3c88-40bd-9d7c-30692966912a.PNG)
 
 
 # Four main criteria and Users
@@ -57,7 +57,7 @@ color          | string(100)   |
 position       | integer       | not null, default 1
 ## `Bonus Features`
 
-![image](https://user-images.githubusercontent.com/99220434/179803946-eca8416c-106a-4596-8fd7-955d57adb318.png)
+![image](https://user-images.githubusercontent.com/100805072/179890702-246bb727-36e1-4fc2-b8d8-fc83e7171a52.PNG)
 
 ## `Comments` _Bonus #1_
 Column Name    | Data Type     | Details
