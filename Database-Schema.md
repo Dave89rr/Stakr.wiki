@@ -24,7 +24,7 @@ cardId         | integer       | not null, FK Cards
 Column Name    | Data Type     | Details
 -------------  | ------------- | -------------
 id             | integer       | not null, primary key
-userId         | integer       | not null, FK Users
+ownerId         | integer       | not null, FK Users
 name           | string(50)    | not null
 
 ## `Stacks`
