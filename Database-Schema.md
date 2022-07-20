@@ -94,7 +94,7 @@ name          | string(50)    | not null
 | ------------------ | --------------------------------------------------------------------------- | ----------------- | -------------- |
 | Users              | BoardRelationships, Workspaces, Comments, Boards, Stacks, Cards, Checklists | N/A               | N/A            |
 | BoardRelationships | N/A                                                                         | Users, Workspaces | N/A            |
-| Workspaces         | BoardRelationships, Boards                                                  | Users             | User (owner)   |
+| Workspaces         | BoardRelationships, Boards                                                  | Users             | Users (owner)  |
 | Boards             | Stacks                                                                      | N/A               | Workspaces     |
 | Stacks             | Cards                                                                       | N/A               | Boards         |
 | Cards              | Comments, Checklists                                                        | N/A               | Stacks         |
