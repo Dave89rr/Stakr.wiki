@@ -24,7 +24,7 @@ cardId         | integer       | not null, FK Cards
 Column Name    | Data Type     | Details
 -------------  | ------------- | -------------
 id             | integer       | not null, primary key
-ownerId         | integer       | not null, FK Users
+ownerId        | integer       | not null, FK Users
 name           | string(50)    | not null
 
 ## `Stacks`
@@ -32,6 +32,7 @@ Column Name    | Data Type     | Details
 -------------  | ------------- | -------------
 id             | integer       | not null, primary key
 boardId        | integer       | not null, FK Boards
+workspaceId    | integer       | not null, FK Workspaces
 username       | string(20)    | not null
 name           | string(50)    | not null
 position       | integer       | not null, default 1
@@ -90,15 +91,15 @@ name          | string(50)    | not null
 
 ## `Relationships Table`
 
-| Model              | Has Many                                                                    | Belongs to Many   | Belongs to One |
-| ------------------ | --------------------------------------------------------------------------- | ----------------- | -------------- |
-| Users              | BoardRelationships, Workspaces, Comments, Boards, Stacks, Cards, Checklists | N/A               | N/A            |
-| BoardRelationships | N/A                                                                         | Users, Workspaces | N/A            |
-| Workspaces         | BoardRelationships, Boards                                                  | Users             | Users (owner)  |
-| Boards             | Stacks                                                                      | N/A               | Workspaces     |
-| Stacks             | Cards                                                                       | N/A               | Boards         |
-| Cards              | Comments, Checklists                                                        | N/A               | Stacks         |
-| Comments           | N/A                                                                         | N/A               | Cards, Users   |
-| Checklists         | ChecklistItems                                                              | N/A               | Cards, Users   |
-| ChecklistItems     | N/A                                                                         | N/A               | Checklists     |
+| Model              | Has Many                                                                    | Belongs to Many   | Belongs to One    |
+| ------------------ | --------------------------------------------------------------------------- | ----------------- | ------------------|
+| Users              | BoardRelationships, Workspaces, Comments, Boards, Stacks, Cards, Checklists | N/A               | N/A               |
+| BoardRelationships | N/A                                                                         | Users, Workspaces | N/A               |
+| Workspaces         | BoardRelationships, Boards, Stacks                                          | Users             | Users (owner)     |
+| Boards             | Stacks                                                                      | N/A               | Workspaces        |
+| Stacks             | Cards                                                                       | N/A               | Boards, Workspaces|
+| Cards              | Comments, Checklists                                                        | N/A               | Stacks            |
+| Comments           | N/A                                                                         | N/A               | Cards, Users      |
+| Checklists         | ChecklistItems                                                              | N/A               | Cards, Users      |
+| ChecklistItems     | N/A                                                                         | N/A               | Checklists        |
 
