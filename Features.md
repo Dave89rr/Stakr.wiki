@@ -31,6 +31,8 @@
 - Users can edit their cards color / position
 - Users can delete their own cards
 
+## Future Features
+
 ## Checklists
 - Users can view a checklist and its respective details
 - Users can create a checklist within a card
